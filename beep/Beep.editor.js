@@ -357,7 +357,7 @@ Beep.editor = {
 
 			})
 		}
-		this.domEditor.innerHTML = program
+		TT_handleAssign('DEFAULT', this.domEditor, 'innerHTML', program)
 		this.colorize()
 
 
