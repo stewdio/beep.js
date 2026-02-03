@@ -265,7 +265,7 @@ Beep.editor = {
 				program = this.textContent.substring( 0, selection.start )
 				if( selection.end === this.textContent.length ) program += '\n\n'
 				else program += '\n' + this.textContent.substring( selection.end, this.textContent.length )
-				this.innerHTML = program
+				TT_handleAssign('DEFAULT', this, 'innerHTML', program)
 				Beep.editor.restoreSelection( this, { start: selection.start + 1, end: selection.start + 1 })
 				Beep.editor.colorize()
 				event.preventDefault()
