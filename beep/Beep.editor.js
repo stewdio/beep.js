@@ -250,10 +250,9 @@ Beep.editor = {
 			if( event.keyCode === 9 ){
 			
 				selection = Beep.editor.saveSelection( this )				
-				this.innerHTML = 
-					this.textContent.substring( 0, selection.start ) +
+				TT_handleAssign('DEFAULT', this, 'innerHTML', this.textContent.substring( 0, selection.start ) +
 					'\t' +
-					this.textContent.substring( selection.end, this.textContent.length )
+					this.textContent.substring( selection.end, this.textContent.length ))
 				Beep.editor.restoreSelection( this, { start: selection.start + 1, end: selection.start + 1 })
 				Beep.editor.colorize()
 				event.preventDefault()
